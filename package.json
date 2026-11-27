@@ -1,0 +1,62 @@
+{
+  "name": "@micropasts/colour-palette",
+  "version": "0.1.0",
+  "description": "Lightweight, framework-agnostic image colour palette extractor built with ColorThief and Tailwind CSS v4.",
+  "type": "module",
+  "main": "./dist/colour-palette.umd.cjs",
+  "module": "./dist/colour-palette.js",
+  "exports": {
+    ".": {
+      "import": "./dist/colour-palette.js",
+      "require": "./dist/colour-palette.umd.cjs"
+    },
+    "./style.css": "./dist/colour-palette.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:docs": "vite build --config vite.docs.config.js",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MicroPasts/colour-palette.git"
+  },
+  "homepage": "https://micropasts.github.io/colour-palette/",
+  "bugs": {
+    "url": "https://github.com/MicroPasts/colour-palette/issues"
+  },
+  "keywords": [
+    "colour-palette",
+    "color-palette",
+    "colorthief",
+    "micropasts",
+    "cultural-heritage",
+    "iiif",
+    "tailwindcss"
+  ],
+  "author": "Daniel Pett",
+  "license": "MPL-2.0",
+  "dependencies": {
+    "colorthief": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.3.0",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "fsevents@2.3.3": true
+  }
+}

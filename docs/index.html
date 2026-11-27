@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@micropasts/colour-palette — Examples</title>
+    <script type="module" crossorigin src="./assets/index-DctTSbcm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DjEowdK2.css">
+  </head>
+  <body class="bg-slate-950 text-slate-100 p-6">
+    <div class="max-w-5xl mx-auto space-y-8">
+      <header class="space-y-1 border-b border-slate-800 pb-4">
+        <h1 class="text-2xl font-semibold">@micropasts/colour-palette</h1>
+        <p class="text-sm text-slate-400">
+          Examples with pre-formatted setup snippets, runtime image loading, and toolbar control flags.
+        </p>
+      </header>
+
+      <!-- Example 1: Default Controls & Runtime setImageElement() -->
+      <section class="space-y-4 rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-semibold">1. Full Controls + Runtime setImageElement()</h2>
+            <p class="text-xs text-slate-400">
+              All toolbar controls enabled; image passed at runtime from an existing <code class="text-indigo-300">&lt;img&gt;</code> element.
+            </p>
+          </div>
+          <img
+            id="demo-source-img"
+            alt="Source portrait"
+            class="h-12 w-12 rounded-lg object-cover border border-slate-700"
+          />
+        </div>
+        <div id="example-1"></div>
+        <pre class="rounded-lg bg-slate-950 border border-slate-800 p-3.5 text-xs text-slate-200 overflow-x-auto"><code id="code-example-1"></code></pre>
+      </section>
+
+      <!-- Example 2: Compact Locked Widget (Disable Image Select, Colour Count & Theme Switcher) -->
+      <section class="space-y-4 rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+        <div>
+          <h2 class="text-base font-semibold">2. Locked Toolbar Controls (Image Select, Count &amp; Theme Hidden)</h2>
+          <p class="text-xs text-slate-400">
+            Sets <code class="text-indigo-300">showImageSelect: false</code>,
+            <code class="text-indigo-300">showColourCount: false</code>, and
+            <code class="text-indigo-300">showThemeSwitcher: false</code> for embedded cards.
+          </p>
+        </div>
+        <div id="example-2"></div>
+        <pre class="rounded-lg bg-slate-950 border border-slate-800 p-3.5 text-xs text-slate-200 overflow-x-auto"><code id="code-example-2"></code></pre>
+      </section>
+
+      <!-- Example 3: Light Theme + Runtime loadImage() & Class Methods -->
+      <section class="space-y-4 rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-semibold">3. Light Theme + Runtime Method Calls</h2>
+            <p class="text-xs text-slate-400">
+              Drives <code class="text-indigo-300">loadImage()</code>, <code class="text-indigo-300">setColourCount()</code>,
+              <code class="text-indigo-300">setFormat()</code>, and <code class="text-indigo-300">getColours()</code> programmatically.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="btn-count-6" class="px-2.5 py-1 rounded text-xs bg-slate-800 hover:bg-slate-700 border border-slate-700">
+              setColourCount(6)
+            </button>
+            <button type="button" id="btn-format-hsl" class="px-2.5 py-1 rounded text-xs bg-slate-800 hover:bg-slate-700 border border-slate-700">
+              setFormat('hsl')
+            </button>
+            <button type="button" id="btn-get-colours" class="px-2.5 py-1 rounded text-xs bg-indigo-600 hover:bg-indigo-500 text-white">
+              getColours()
+            </button>
+          </div>
+        </div>
+        <div id="example-3-output" class="font-mono text-xs rounded-lg bg-slate-950 border border-slate-800 px-3 py-2 text-slate-300 overflow-x-auto">
+          Colours will appear here when getColours() is clicked.
+        </div>
+        <div id="example-3"></div>
+        <pre class="rounded-lg bg-slate-950 border border-slate-800 p-3.5 text-xs text-slate-200 overflow-x-auto"><code id="code-example-3"></code></pre>
+      </section>
+    </div>
+
+  </body>
+</html>

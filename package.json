@@ -1,6 +1,6 @@
 {
   "name": "@micropasts/colour-palette",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lightweight, framework-agnostic image colour palette extractor built with ColorThief and Tailwind CSS v4.",
   "type": "module",
   "main": "./dist/colour-palette.umd.cjs",

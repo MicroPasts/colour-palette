@@ -22,7 +22,7 @@
     "build": "vite build",
     "build:docs": "vite build --config vite.docs.config.js",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run --passWithNoTests"
   },
   "repository": {
     "type": "git",

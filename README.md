@@ -361,4 +361,4 @@ npm test
 
 ## License
 
-This project is licensed under the **Mozilla Public License Version 2.0 (MPL-2.0)** — see the `LICENSE.md` file for details.
+This project is licensed under the MIT license.
